@@ -164,16 +164,8 @@ export default function Contact() {
                 </a>
               </li>
               <li>
-                <span
-                  style={{
-                    display: "inline-flex",
-                    flex: "none",
-                    color: "var(--sq2)",
-                  }}
-                >
-                  <WhatsAppIcon size={18} />
-                </span>
-                <span>WhatsApp: {WHATSAPP_DISPLAY}</span>
+                <Icon name="phone" size={18} />
+                <a href={`tel:+${WHATSAPP_NUMBER}`}>{WHATSAPP_DISPLAY.trim()}</a>
               </li>
             </ul>
             <a

@@ -10,7 +10,7 @@ export const profile = {
   location: "Chennai, Tamil Nadu, India",
   linkedin: "https://www.linkedin.com/in/suganya-r-75a181358", // PLACEHOLDER
   github: "https://github.com/suganyagit30", // PLACEHOLDER
-  resume: "/Suganya-Dev-Resume.pdf", // PLACEHOLDER: put the PDF in /public with this name
+  resume: "/suganya-resume.pdf",
   photo: "/profile.jpg", // PLACEHOLDER: put your photo in /public with this name
 };
 
@@ -38,23 +38,23 @@ export const skills = [
   {
     title: "Backend",
     icon: "server",
-    items: ["Node.js", "Express.js", "RESTful API Development"],
+    items: ["FastAPI", "Node.js", "Express.js"],
   },
   { title: "Databases", icon: "database", items: ["MySQL", "MongoDB"] },
   {
     title: "Core Concepts",
     icon: "cube",
-    items: ["Object-Oriented Programming (OOP)"],
+    items: ["Object-Oriented Programming (OOP)", "RESTful APIs"],
   },
   {
     title: "Data Science",
     icon: "chart",
-    items: ["Pandas", "NumPy", "Matplotlib"],
+    items: ["Pandas", "NumPy", "Matplotlib", "Seaborn"],
   },
   {
     title: "Machine Learning",
     icon: "brain",
-    items: ["Machine Learning Fundamentals"],
+    items: ["Machine Learning Fundamentals", "Scikit-learn"],
   },
   {
     title: "Tools",
@@ -95,6 +95,7 @@ export const projects = [
   {
     title: "AI-Powered Career Recommendation System",
     thumb: "career",
+    image: "/images/projects/pathai.png",
     description:
       "A Python and Streamlit-based application that recommends suitable colleges, courses, and study materials based on students' skills, academic marks, interests, and future career goals.",
     tech: ["Python", "Streamlit"],
@@ -106,11 +107,14 @@ export const projects = [
       "Study material recommendations",
     ],
     demo: "", // PLACEHOLDER: add live project URL
-    repo: "", // PLACEHOLDER: add GitHub repository URL
+    repo: "https://github.com/suganyagit30/path-ai",
   },
   {
     title: "AI-Enhanced Social Media Web Application",
     thumb: "social",
+    image: "/images/projects/dropie-dark.png",
+    imageBg: "#0A0A0A",
+    imageZoom: 1.5,
     description:
       "A MERN-stack social media web application that allows users to connect, interact, and share content. It includes AI-powered content suggestions using the ChatGPT API.",
     tech: [
@@ -130,8 +134,8 @@ export const projects = [
       "Likes, comments, and sharing",
       "AI-powered captions, suggestions, and hashtags",
     ],
-    demo: "", // PLACEHOLDER
-    repo: "", // PLACEHOLDER
+    demo: "https://dropie-app.netlify.app/",
+    repo: "https://github.com/suganyagit30/dropie",
   },
 ];
 

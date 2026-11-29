@@ -31,7 +31,11 @@ export default function Projects() {
       <div className="plist">
         {projects.map((p, i) => (
           <article key={p.title} className="proj">
-            <div className="proj-media"><Thumb kind={p.thumb} title={p.title} /></div>
+            <div className={`proj-media${p.image ? " has-img" : ""}`} style={p.imageBg ? { background: p.imageBg } : undefined}>
+              {p.image
+                ? <img className="proj-img" style={p.imageZoom ? { transform: `scale(${p.imageZoom})` } : undefined} src={p.image} alt={`${p.title} screenshot`} loading="lazy" />
+                : <Thumb kind={p.thumb} title={p.title} />}
+            </div>
             <div className="proj-body">
               <span className="proj-no">Project {String(i + 1).padStart(2, '0')}</span>
               <h3>{p.title}</h3>
@@ -42,7 +46,7 @@ export default function Projects() {
                 {p.features.map(f => <li key={f}><Icon name="check" size={16} />{f}</li>)}
               </ul>
               <div className="cta-row">
-                <LinkBtn href={p.demo} primary><Icon name="external" size={16} /> View Project</LinkBtn>
+                {p.demo && <LinkBtn href={p.demo} primary><Icon name="external" size={16} /> View Project</LinkBtn>}
                 <LinkBtn href={p.repo}><Icon name="github" size={16} /> GitHub Repository</LinkBtn>
               </div>
             </div>
